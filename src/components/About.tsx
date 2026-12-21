@@ -1,4 +1,4 @@
-import { DocumentArrowDownIcon, MapPinIcon, EnvelopeIcon, PhoneIcon } from '@heroicons/react/24/outline';
+import { DocumentArrowDownIcon, MapPinIcon, EnvelopeIcon, PhoneIcon, AcademicCapIcon } from '@heroicons/react/24/outline';
 import { personalInfo } from '../data/portfolio';
 import SectionHeading from './SectionHeading';
 
@@ -7,6 +7,13 @@ const stats = [
   { value: '10+', label: 'Projects built' },
   { value: '2', label: 'Products contributed to' },
 ];
+
+const education = {
+  degree: 'B.Sc. Computer Engineering',
+  school: 'Obafemi Awolowo University, Ile-Ife',
+  period: '2021/2022 – 2024/2025 sessions',
+  result: 'Second Class Honours (Upper Division), CGPA 4.21/5.00',
+};
 
 function About() {
   const handleDownloadResume = () => {
@@ -53,6 +60,19 @@ function About() {
                   </div>
                 ))}
               </dl>
+
+              <div>
+                <h3 className="text-xl font-semibold text-gray-900 dark:text-white">Education</h3>
+                <div className="mt-4 flex gap-3">
+                  <AcademicCapIcon className="h-6 w-6 shrink-0 text-primary dark:text-primary-light" aria-hidden="true" />
+                  <div className="text-sm text-gray-600 dark:text-gray-300 space-y-1">
+                    <p className="text-base font-medium text-gray-900 dark:text-white">{education.degree}</p>
+                    <p>{education.school}</p>
+                    <p>{education.period}</p>
+                    <p>{education.result}</p>
+                  </div>
+                </div>
+              </div>
 
               <ul className="space-y-3 text-sm">
                 {contact.map((item) => (
